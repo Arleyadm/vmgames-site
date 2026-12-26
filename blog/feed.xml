@@ -7,8 +7,108 @@
     <atom:link href="https://vmgames.com.br/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notícias de games, lançamentos, análises, guias e promoções em português. Publicado pela VM Games, estúdio independente de Catalão, Goiás.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:46:49 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:53:32 -0300</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Como funciona o loop de um jogo: entrada, atualização e desenho</title>
+      <link>https://vmgames.com.br/blog/loop-jogo-atualizacao-desenho/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/loop-jogo-atualizacao-desenho/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:39:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Durante uma partida, o jogo repete um ciclo de trabalho.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/60-fps-120-fps-diferenca-games-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Coordenadas nos games: por que um objeto acompanha outro quando ele gira</title>
+      <link>https://vmgames.com.br/blog/godot-coordenadas-locais-globais/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/godot-coordenadas-locais-globais/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:38:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Um objeto pode ter uma posição medida em relação ao mundo ou em relação a outro objeto.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/publicar-jogo-steam-custos-steam-direct-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Capturas na Steam: onde encontrar e como compartilhar sem entregar spoilers</title>
+      <link>https://vmgames.com.br/blog/steam-capturas-organizar-comunidade/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-capturas-organizar-comunidade/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:37:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Jogos integrados ao sistema de capturas da Steam podem enviar imagens para a biblioteca de capturas do cliente.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/como-acompanhar-lancamentos-steam.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>O que são depots da Steam e por que duas instalações podem ter tamanhos diferentes</title>
+      <link>https://vmgames.com.br/blog/steam-depots-idiomas-arquivos/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-depots-idiomas-arquivos/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:36:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Depots são conjuntos de arquivos distribuídos pela Steam.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/publicar-jogo-steam-custos-steam-direct-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Branches na Steam: por que alguns jogos oferecem versões diferentes</title>
+      <link>https://vmgames.com.br/blog/steam-ramo-beta-voltar-versao/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-ramo-beta-voltar-versao/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:35:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Uma branch da Steam é um canal que pode distribuir uma versão diferente do jogo.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/publicar-jogo-steam-custos-steam-direct-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Steam Deck: como interpretar os selos de compatibilidade</title>
+      <link>https://vmgames.com.br/blog/steam-compatibilidade-portatil-selos/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-compatibilidade-portatil-selos/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:34:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>A revisão de compatibilidade da Steam ajuda a saber como um jogo se comporta no aparelho.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/como-acompanhar-lancamentos-steam.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Como vender a trilha sonora do seu jogo na Steam</title>
+      <link>https://vmgames.com.br/blog/steam-vender-trilha-jogo/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-vender-trilha-jogo/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:33:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>A Steam oferece um tipo de produto próprio para trilhas sonoras.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/audio-games-estereo-surround-virtual-headset-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Como medir quais campanhas ajudam a vender seu jogo na Steam</title>
+      <link>https://vmgames.com.br/blog/steam-utm-campanha-jogo/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-utm-campanha-jogo/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:32:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>O Steamworks oferece relatórios de links com parâmetros UTM.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/como-acompanhar-lancamentos-steam.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Bundle colaborativo no itch.io: como vender com outros estúdios</title>
+      <link>https://vmgames.com.br/blog/itch-io-bundle-colaborativo/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/itch-io-bundle-colaborativo/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:31:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>Um bundle colaborativo reúne projetos de criadores diferentes numa única oferta.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/publicar-jogo-steam-custos-steam-direct-real.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Preço livre no itch.io: como vender seu jogo com um valor mínimo</title>
+      <link>https://vmgames.com.br/blog/itch-io-preco-livre/</link>
+      <guid isPermaLink="true">https://vmgames.com.br/blog/itch-io-preco-livre/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:30:00 -0300</pubDate>
+      <dc:creator>Arley Vieira</dc:creator>
+      <category>Guias</category>
+      <description>No itch.io, o valor exibido na página do jogo pode funcionar como mínimo.</description>
+      <enclosure url="https://vmgames.com.br/blog/img/capas/publicar-jogo-steam-custos-steam-direct-real.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Avaliações recentes ou totais na Steam: qual número olhar?</title>
       <link>https://vmgames.com.br/blog/steam-reviews-recentes-todas-diferenca/</link>
@@ -208,106 +308,6 @@
       <category>Guias</category>
       <description>Cosméticos, anúncios, passes e conveniência financiam o jogo — com impactos diferentes no design.</description>
       <enclosure url="https://vmgames.com.br/blog/img/capas/free-to-play-como-jogos-gratis-ganham-dinheiro-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Battle Pass vale a pena? Como calcular tempo, preço e recompensa</title>
-      <link>https://vmgames.com.br/blog/battle-pass-vale-a-pena-como-calcular/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/battle-pass-vale-a-pena-como-calcular/</guid>
-      <pubDate>Mon, 26 Oct 2026 13:08:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Guias</category>
-      <description>O passe pode parecer barato, mas exige horas e cria pressão para jogar.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/battle-pass-vale-a-pena-como-calcular-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Gacha, pity e banners: como esses sistemas funcionam</title>
-      <link>https://vmgames.com.br/blog/gacha-pity-banner-moeda-como-funciona/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/gacha-pity-banner-moeda-como-funciona/</guid>
-      <pubDate>Mon, 26 Oct 2026 13:00:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Guias</category>
-      <description>Entenda probabilidade, garantia e moedas antes de gastar em personagens ou itens aleatórios.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/gacha-pity-banner-moeda-como-funciona-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Steam Workshop: como instalar, atualizar e remover mods corretamente</title>
-      <link>https://vmgames.com.br/blog/steam-workshop-instalar-remover-mods/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/steam-workshop-instalar-remover-mods/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:40:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>PC</category>
-      <description>Assinar um item é simples, mas dependências e saves exigem atenção.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/steam-workshop-instalar-remover-mods-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Como instalar mods com segurança e evitar arquivos maliciosos</title>
-      <link>https://vmgames.com.br/blog/modificar-jogos-mods-com-seguranca/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/modificar-jogos-mods-com-seguranca/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:32:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Guias</category>
-      <description>Backup, fonte confiável e compatibilidade de versão são essenciais antes de modificar um jogo.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/modificar-jogos-mods-com-seguranca-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Áudio estéreo ou surround virtual em games: qual escolher</title>
-      <link>https://vmgames.com.br/blog/audio-games-estereo-surround-virtual-headset/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/audio-games-estereo-surround-virtual-headset/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:24:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Posicionamento depende da mixagem do jogo, do fone e da adaptação do jogador.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/audio-games-estereo-surround-virtual-headset-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Drift no controle: causas, testes e quando acionar a garantia</title>
-      <link>https://vmgames.com.br/blog/drift-controle-causas-limpeza-garantia/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/drift-controle-causas-limpeza-garantia/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:16:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Movimento sozinho pode vir de desgaste, sujeira, calibração ou defeito — e cada caso pede uma abordagem.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/drift-controle-causas-limpeza-garantia-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>OLED e burn-in em games: qual é o risco e como reduzir</title>
-      <link>https://vmgames.com.br/blog/oled-burn-in-games-como-reduzir-risco/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/oled-burn-in-games-como-reduzir-risco/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:08:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Elementos fixos exigem cuidado, mas recursos modernos e uso variado diminuem a exposição.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/oled-burn-in-games-como-reduzir-risco-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>HDR em jogos: como configurar sem deixar a imagem lavada</title>
-      <link>https://vmgames.com.br/blog/hdr-games-configurar-sem-imagem-lavada/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/hdr-games-configurar-sem-imagem-lavada/</guid>
-      <pubDate>Mon, 26 Oct 2026 12:00:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Brilho máximo, nível de preto e mapeamento de tons precisam estar alinhados entre jogo e tela.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/hdr-games-configurar-sem-imagem-lavada-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Input lag em TV e monitor: como reduzir o atraso nos jogos</title>
-      <link>https://vmgames.com.br/blog/input-lag-monitor-tv-games-reduzir/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/input-lag-monitor-tv-games-reduzir/</guid>
-      <pubDate>Mon, 26 Oct 2026 11:40:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Modo Jogo, processamento de imagem e conexão correta fazem diferença maior que muitos acessórios.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/input-lag-monitor-tv-games-reduzir-real.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Gargalo de CPU ou GPU: como identificar sem cair em calculadora mágica</title>
-      <link>https://vmgames.com.br/blog/gargalo-cpu-gpu-pc-games-identificar/</link>
-      <guid isPermaLink="true">https://vmgames.com.br/blog/gargalo-cpu-gpu-pc-games-identificar/</guid>
-      <pubDate>Mon, 26 Oct 2026 11:32:00 -0300</pubDate>
-      <dc:creator>Arley Vieira</dc:creator>
-      <category>Hardware</category>
-      <description>Aprenda a observar uso, tempo de quadro e configurações antes de trocar peças.</description>
-      <enclosure url="https://vmgames.com.br/blog/img/capas/gargalo-cpu-gpu-pc-games-identificar-real.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>

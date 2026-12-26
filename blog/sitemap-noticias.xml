@@ -2,6 +2,116 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://vmgames.com.br/blog/loop-jogo-atualizacao-desenho/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:39:00-03:00</news:publication_date>
+      <news:title>Como funciona o loop de um jogo: entrada, atualização e desenho</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/godot-coordenadas-locais-globais/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:38:00-03:00</news:publication_date>
+      <news:title>Coordenadas nos games: por que um objeto acompanha outro quando ele gira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-capturas-organizar-comunidade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:37:00-03:00</news:publication_date>
+      <news:title>Capturas na Steam: onde encontrar e como compartilhar sem entregar spoilers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-depots-idiomas-arquivos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:36:00-03:00</news:publication_date>
+      <news:title>O que são depots da Steam e por que duas instalações podem ter tamanhos diferentes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-ramo-beta-voltar-versao/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:35:00-03:00</news:publication_date>
+      <news:title>Branches na Steam: por que alguns jogos oferecem versões diferentes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-compatibilidade-portatil-selos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:34:00-03:00</news:publication_date>
+      <news:title>Steam Deck: como interpretar os selos de compatibilidade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-vender-trilha-jogo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:33:00-03:00</news:publication_date>
+      <news:title>Como vender a trilha sonora do seu jogo na Steam</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/steam-utm-campanha-jogo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:32:00-03:00</news:publication_date>
+      <news:title>Como medir quais campanhas ajudam a vender seu jogo na Steam</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/itch-io-bundle-colaborativo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:31:00-03:00</news:publication_date>
+      <news:title>Bundle colaborativo no itch.io: como vender com outros estúdios</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://vmgames.com.br/blog/itch-io-preco-livre/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>VM Games</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:30:00-03:00</news:publication_date>
+      <news:title>Preço livre no itch.io: como vender seu jogo com um valor mínimo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://vmgames.com.br/blog/steam-reviews-recentes-todas-diferenca/</loc>
     <news:news>
       <news:publication>
