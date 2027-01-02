@@ -10,6 +10,7 @@ categoria: noticias
 tags: [Sugar Strike, VM Games, FPS, multiplayer, jogos de navegador]
 autor: arley
 publicado_em: 2026-08-20T22:22:00-03:00
+atualizado_em: 2027-01-02T01:30:00-03:00
 destaque: true
 recomendada: true
 confiabilidade: confirmado
@@ -31,6 +32,12 @@ seo:
   descricao: "Sugar Strike é um FPS multiplayer grátis que roda no navegador, com salas online, dez armas e um motor 3D próprio. Veja como funciona."
 origem: manual
 ---
+
+> **Atualização de 2 de janeiro de 2027:** o Sugar Strike foi refeito do zero. A versão
+> atual tem 21 armas, sete modos e dez fases, não tem mais partida por Wi-Fi e abre em
+> [sugarstrike.com.br](https://sugarstrike.com.br/). O texto abaixo descreve a primeira
+> versão, que continua disponível como
+> [Sugar Strike Clássico](https://sugarstrike.com.br/classico/).
 
 **Sugar Strike** é um jogo de tiro em primeira pessoa que troca cenários militares por
 uma cidade de doces. O FPS multiplayer da VM Games roda diretamente no navegador em

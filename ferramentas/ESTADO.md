@@ -100,9 +100,10 @@ Regras que dependem de quem escreve:
    tela mostra lixo — conferir com `od -c` antes de sair consertando o que não está quebrado.
 4. **Nunca usar `Set-Content` / `Out-File` do PowerShell** em arquivo de código: corrompe
    acento. Usar as ferramentas de edição ou heredoc no bash.
-5. **`sugar-strike/jogar/` é área proibida.** É cópia byte a byte dos assets do app Android
-   e é carregada dentro do WebView. Não tem barra de navegação, não recebe link do blog e
-   **não pode receber AdSense**.
+5. **`sugar-strike/jogar/` é só uma ponte desde 02/01/2027.** O Sugar Strike foi refeito do
+   zero e fica em <https://sugarstrike.com.br/jogar/>, publicado por outro projeto. A página
+   daqui leva direto para lá. Não guardar cópia do jogo neste repositório: ela envelhece. O
+   jogo antigo está no histórico do git e em <https://sugarstrike.com.br/classico/>.
 6. **`ads.txt` e `app-ads.txt` não se tocam.** Estão fixados como LF no `.gitattributes` e
    sustentam a receita do AdMob e do AdSense.
 7. **Agrupar notícia por palavra em comum erra feio.** "Nintendo" e "Switch" bastavam para

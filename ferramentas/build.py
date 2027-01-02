@@ -881,7 +881,7 @@ class Construtor:
         # sitemap geral do site, na raiz
         paginas_site = ["/", "/sobre.html", "/privacidade.html", "/termos.html",
                         "/turbo-race/", "/sky-vanguard/", "/sugar-strike/",
-                        "/sugar-strike/jogar/", "/blog/"]
+                        "/blog/"]
         linhas = "\n".join(f"  <url><loc>{self.base_url}{p}</loc></url>" for p in paginas_site)
         self.escrever("/sitemap.xml",
                       '<?xml version="1.0" encoding="UTF-8"?>\n'
